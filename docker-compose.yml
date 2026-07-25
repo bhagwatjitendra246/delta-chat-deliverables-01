@@ -1,0 +1,10 @@
+services:
+  delta-chat:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./outputs:/app/outputs
+      - ./traces:/app/traces
+    stdin_open: true
+    tty: true

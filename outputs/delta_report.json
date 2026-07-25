@@ -1,0 +1,907 @@
+{
+  "base_pid": "PID-EXPORT",
+  "comparison_pid": "PID-LIFT",
+  "comparison_mode": "cross-document comparative delta",
+  "warning": "Inputs represent different compressor services, not confirmed revisions of one drawing.",
+  "summary": {
+    "modified": 6,
+    "removed": 30,
+    "added": 30
+  },
+  "fields": {
+    "base": {
+      "tag_number": "26-KA-902",
+      "service": "3RD STAGE HP GAS EXPORT COMPRESSOR",
+      "duty_kw": "1835",
+      "flow_rate_kg_h": "62809",
+      "operating_pressure_barg": "199 / 108.5",
+      "operating_temperature_c": "77 - 109 / 50",
+      "design_pressure_barg": "FV / 286 / FV / 286",
+      "design_temperature_c": "-46 / 160 / -46 / 160",
+      "vendor": "MAN ENERGY SOLUTIONS"
+    },
+    "comparison": {
+      "tag_number": "26-KA-901",
+      "service": "3RD STAGE HP GAS LIFT COMPRESSOR",
+      "duty_kw": "776",
+      "flow_rate_kg_h": "19057",
+      "operating_pressure_barg": "229 / 108.5",
+      "operating_temperature_c": "122 - 135 / 50",
+      "design_pressure_barg": "FV / 286 / FV / 286",
+      "design_temperature_c": "-46 / 160 / -46 / 160",
+      "vendor": "MAN ENERGY SOLUTIONS"
+    }
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Duty Kw changed from '1835' to '776'.",
+      "old_value": "1835",
+      "new_value": "776",
+      "confidence": 0.99
+    },
+    {
+      "id": "C002",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Flow Rate Kg H changed from '62809' to '19057'.",
+      "old_value": "62809",
+      "new_value": "19057",
+      "confidence": 0.99
+    },
+    {
+      "id": "C003",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Operating Pressure Barg changed from '199 / 108.5' to '229 / 108.5'.",
+      "old_value": "199 / 108.5",
+      "new_value": "229 / 108.5",
+      "confidence": 0.99
+    },
+    {
+      "id": "C004",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Operating Temperature C changed from '77 - 109 / 50' to '122 - 135 / 50'.",
+      "old_value": "77 - 109 / 50",
+      "new_value": "122 - 135 / 50",
+      "confidence": 0.99
+    },
+    {
+      "id": "C005",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Service changed from '3RD STAGE HP GAS EXPORT COMPRESSOR' to '3RD STAGE HP GAS LIFT COMPRESSOR'.",
+      "old_value": "3RD STAGE HP GAS EXPORT COMPRESSOR",
+      "new_value": "3RD STAGE HP GAS LIFT COMPRESSOR",
+      "confidence": 0.99
+    },
+    {
+      "id": "C006",
+      "change_type": "modified",
+      "item_type": "equipment_attribute",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag Number changed from '26-KA-902' to '26-KA-901'.",
+      "old_value": "26-KA-902",
+      "new_value": "26-KA-901",
+      "confidence": 0.99
+    },
+    {
+      "id": "C007",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-CK-921.",
+      "old_value": "26-CK-921",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C008",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-CX-9021.",
+      "old_value": "26-CX-9021",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C009",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-CX-9222.",
+      "old_value": "26-CX-9222",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C010",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-FV-9038.",
+      "old_value": "26-FV-9038",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C011",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-KA-902.",
+      "old_value": "26-KA-902",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C012",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-KZ-902.",
+      "old_value": "26-KZ-902",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C013",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-PDI-9015.",
+      "old_value": "26-PDI-9015",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C014",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-PIT-9087.",
+      "old_value": "26-PIT-9087",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C015",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-PY-9087A.",
+      "old_value": "26-PY-9087A",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C016",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26-PY-9087B.",
+      "old_value": "26-PY-9087B",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C017",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9031.",
+      "old_value": "26BL9031",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C018",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9032.",
+      "old_value": "26BL9032",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C019",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9033.",
+      "old_value": "26BL9033",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C020",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9034.",
+      "old_value": "26BL9034",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C021",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9036.",
+      "old_value": "26BL9036",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C022",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26BL9854.",
+      "old_value": "26BL9854",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C023",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9119.",
+      "old_value": "26CB9119",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C024",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9120.",
+      "old_value": "26CB9120",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C025",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9121.",
+      "old_value": "26CB9121",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C026",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9122.",
+      "old_value": "26CB9122",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C027",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9123.",
+      "old_value": "26CB9123",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C028",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9124.",
+      "old_value": "26CB9124",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C029",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9130.",
+      "old_value": "26CB9130",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C030",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9131.",
+      "old_value": "26CB9131",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C031",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9271.",
+      "old_value": "26CB9271",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C032",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9272.",
+      "old_value": "26CB9272",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C033",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9811.",
+      "old_value": "26CB9811",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C034",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26CB9812.",
+      "old_value": "26CB9812",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C035",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26GB9035.",
+      "old_value": "26GB9035",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C036",
+      "change_type": "removed",
+      "item_type": "tag",
+      "location_a": {
+        "page": 1
+      },
+      "location_b": null,
+      "description": "Tag present only in base document: 26GB9129.",
+      "old_value": "26GB9129",
+      "new_value": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "C037",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-CK-911.",
+      "old_value": null,
+      "new_value": "26-CK-911",
+      "confidence": 0.9
+    },
+    {
+      "id": "C038",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-CX-9011.",
+      "old_value": null,
+      "new_value": "26-CX-9011",
+      "confidence": 0.9
+    },
+    {
+      "id": "C039",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-CX-9122.",
+      "old_value": null,
+      "new_value": "26-CX-9122",
+      "confidence": 0.9
+    },
+    {
+      "id": "C040",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-FV-9076.",
+      "old_value": null,
+      "new_value": "26-FV-9076",
+      "confidence": 0.9
+    },
+    {
+      "id": "C041",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-HA-911.",
+      "old_value": null,
+      "new_value": "26-HA-911",
+      "confidence": 0.9
+    },
+    {
+      "id": "C042",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-KA-901.",
+      "old_value": null,
+      "new_value": "26-KA-901",
+      "confidence": 0.9
+    },
+    {
+      "id": "C043",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-KZ-901.",
+      "old_value": null,
+      "new_value": "26-KZ-901",
+      "confidence": 0.9
+    },
+    {
+      "id": "C044",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PDI-9054.",
+      "old_value": null,
+      "new_value": "26-PDI-9054",
+      "confidence": 0.9
+    },
+    {
+      "id": "C045",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PDIT-9757.",
+      "old_value": null,
+      "new_value": "26-PDIT-9757",
+      "confidence": 0.9
+    },
+    {
+      "id": "C046",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PIT-9055.",
+      "old_value": null,
+      "new_value": "26-PIT-9055",
+      "confidence": 0.9
+    },
+    {
+      "id": "C047",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PIT-9077.",
+      "old_value": null,
+      "new_value": "26-PIT-9077",
+      "confidence": 0.9
+    },
+    {
+      "id": "C048",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PY-9077A.",
+      "old_value": null,
+      "new_value": "26-PY-9077A",
+      "confidence": 0.9
+    },
+    {
+      "id": "C049",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-PY-9077B.",
+      "old_value": null,
+      "new_value": "26-PY-9077B",
+      "confidence": 0.9
+    },
+    {
+      "id": "C050",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26-TIT-9211.",
+      "old_value": null,
+      "new_value": "26-TIT-9211",
+      "confidence": 0.9
+    },
+    {
+      "id": "C051",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9072.",
+      "old_value": null,
+      "new_value": "26BL9072",
+      "confidence": 0.9
+    },
+    {
+      "id": "C052",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9073.",
+      "old_value": null,
+      "new_value": "26BL9073",
+      "confidence": 0.9
+    },
+    {
+      "id": "C053",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9074.",
+      "old_value": null,
+      "new_value": "26BL9074",
+      "confidence": 0.9
+    },
+    {
+      "id": "C054",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9075.",
+      "old_value": null,
+      "new_value": "26BL9075",
+      "confidence": 0.9
+    },
+    {
+      "id": "C055",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9077.",
+      "old_value": null,
+      "new_value": "26BL9077",
+      "confidence": 0.9
+    },
+    {
+      "id": "C056",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9333.",
+      "old_value": null,
+      "new_value": "26BL9333",
+      "confidence": 0.9
+    },
+    {
+      "id": "C057",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9335.",
+      "old_value": null,
+      "new_value": "26BL9335",
+      "confidence": 0.9
+    },
+    {
+      "id": "C058",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9363.",
+      "old_value": null,
+      "new_value": "26BL9363",
+      "confidence": 0.9
+    },
+    {
+      "id": "C059",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26BL9754.",
+      "old_value": null,
+      "new_value": "26BL9754",
+      "confidence": 0.9
+    },
+    {
+      "id": "C060",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9162.",
+      "old_value": null,
+      "new_value": "26CB9162",
+      "confidence": 0.9
+    },
+    {
+      "id": "C061",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9163.",
+      "old_value": null,
+      "new_value": "26CB9163",
+      "confidence": 0.9
+    },
+    {
+      "id": "C062",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9164.",
+      "old_value": null,
+      "new_value": "26CB9164",
+      "confidence": 0.9
+    },
+    {
+      "id": "C063",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9165.",
+      "old_value": null,
+      "new_value": "26CB9165",
+      "confidence": 0.9
+    },
+    {
+      "id": "C064",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9166.",
+      "old_value": null,
+      "new_value": "26CB9166",
+      "confidence": 0.9
+    },
+    {
+      "id": "C065",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9167.",
+      "old_value": null,
+      "new_value": "26CB9167",
+      "confidence": 0.9
+    },
+    {
+      "id": "C066",
+      "change_type": "added",
+      "item_type": "tag",
+      "location_a": null,
+      "location_b": {
+        "page": 1
+      },
+      "description": "Tag present only in comparison document: 26CB9171.",
+      "old_value": null,
+      "new_value": "26CB9171",
+      "confidence": 0.9
+    }
+  ]
+}

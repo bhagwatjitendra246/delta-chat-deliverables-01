@@ -1,0 +1,7 @@
+Created outputs/delta_report.json, outputs/delta_report.md, and traces/76a2c532-9ae5-4485-976d-cb326d1ecfa4.json
+
+EVALUATION SCORECARD
+Attribute extraction accuracy: 1.000 (6/6)
+Chat answer correctness:      1.000 (2/2)
+Citation accuracy:            1.000 (2/2)
+Known failure: geometric symbol movement is not evaluated from vector primitives in this focused build.

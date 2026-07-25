@@ -1,0 +1,36 @@
+{
+  "trace_id": "13211d02-fe1c-4649-b647-e8aa78dae0c2",
+  "total_ms": 182.32,
+  "events": [
+    {
+      "stage": "ingest_base",
+      "duration_ms": 117.63,
+      "status": "ok",
+      "error": null,
+      "path": "data/samples/export_gas_compressor.pdf"
+    },
+    {
+      "stage": "ingest_comparison",
+      "duration_ms": 58.46,
+      "status": "ok",
+      "error": null,
+      "path": "data/samples/lift_gas_compressor.pdf"
+    },
+    {
+      "stage": "delta",
+      "duration_ms": 6.12,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "stage": "report",
+      "duration_ms": 0.0,
+      "status": "ok",
+      "error": null
+    }
+  ],
+  "delta_count": 66,
+  "llm_calls": 0,
+  "tokens": 0,
+  "estimated_cost_usd": 0
+}

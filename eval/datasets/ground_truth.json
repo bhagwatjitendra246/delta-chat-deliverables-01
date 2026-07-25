@@ -1,0 +1,11 @@
+{
+  "expected_attributes": {
+    "duty_kw": ["1835", "776"],
+    "flow_rate_kg_h": ["62809", "19057"],
+    "operating_pressure_barg": ["199 / 108.5", "229 / 108.5"]
+  },
+  "qa": [
+    {"question":"What are the compressor duties?","must_contain":["1835","776"],"citation_count":2},
+    {"question":"Compare flow rates.","must_contain":["62809","19057"],"citation_count":2}
+  ]
+}
